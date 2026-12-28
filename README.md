@@ -1,1 +1,1 @@
-# ai-story-videos
+# story-videos
